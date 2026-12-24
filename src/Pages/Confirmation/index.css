@@ -1,0 +1,10 @@
+:root{
+    --second-black: #0B1C30;
+    --second-gray: #434655;
+    --second-border: #C3C6D7;
+    --bg-gray: #EFF4FF;
+    --second-blue: #004AC6;
+}
+body{
+    background-color: #F8F9FF;
+}
