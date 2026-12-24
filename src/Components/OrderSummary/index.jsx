@@ -2,6 +2,7 @@ import { useContext, useState } from "react";
 import { AppContext } from "../../context";
 import { addons } from "../../assets/data";
 import {Link} from 'react-router'
+import arrow from '../../assets/arrow.svg'
 
 export default function OrderSummary() {
   const { selectedPlan, billPeriod, selectedAddons } = useContext(AppContext);
@@ -113,7 +114,7 @@ export default function OrderSummary() {
             <Link to="/confirmation" className="md:col-span-6 md:col-start-7 lg:col-span-12 sm:col-span-12 w-full flex items-center justify-center gap-2 text-[14px] py-3 px-4 rounded-lg bg-(--text-blue) text-white">
               Continue with this plan
               <img
-                src="src\assets\arrow.svg"
+                src={arrow}
                 alt=""
                 width="16px"
                 height="16px"

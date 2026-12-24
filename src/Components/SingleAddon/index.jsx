@@ -1,5 +1,7 @@
 import { useContext, useRef, useState } from "react";
 import { AppContext } from "../../context";
+import checkbox from "../../assets/checkbox.svg"
+import checkedbox from "../../assets/checkedbox.svg"
 
 export default function SingleAddon({ addon }) {
   const { billPeriod, selectedAddons, setSelectedAddons } =
@@ -28,8 +30,8 @@ export default function SingleAddon({ addon }) {
         <img
           src={
             addonSelected
-              ? "src/assets/checkedbox.svg"
-              : "src/assets/checkbox.svg"
+              ? checkedbox
+              : checkbox
           }
           alt=""
           width="20px"

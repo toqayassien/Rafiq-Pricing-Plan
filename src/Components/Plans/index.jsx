@@ -1,6 +1,8 @@
 import { useContext } from "react";
 import { AppContext } from "../../context";
 import { plans } from "../../assets/data";
+import checkmark from "../../assets/checkmark.svg"
+import whiteCheck from "../../assets/whiteCheck.svg"
 
 export default function Plans() {
   let { billPeriod, selectedPlan, setSelectedPlan } = useContext(AppContext);
@@ -60,7 +62,7 @@ export default function Plans() {
                         return (
                           <div className="flex gap-2.5">
                             <img
-                              src="src\assets\checkmark.svg"
+                              src={checkmark}
                               alt=""
                               width="16px"
                               height="16px"
@@ -80,7 +82,7 @@ export default function Plans() {
                 >
                   {selectedPlan.id === plan.id ? (
                     <div className="flex justify-center items-center gap-2">
-                      <img src="src\assets\whiteCheck.svg" />
+                      <img src={whiteCheck} />
                       Selected Plan
                     </div>
                   ) : (
