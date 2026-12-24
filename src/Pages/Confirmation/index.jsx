@@ -1,5 +1,5 @@
 import { useContext } from "react";
-import { AppContext } from "../../context";
+import { AppContext } from "../../Context";
 import "./index.css";
 import { addons } from "../../assets/data";
 import confirm from "../../assets/confirm.svg";

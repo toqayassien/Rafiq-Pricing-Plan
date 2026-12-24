@@ -1,5 +1,5 @@
 import { useContext } from "react";
-import { AppContext } from "../../context";
+import { AppContext } from "../../Context";
 
 export default function BillPeriodToggle() {
   const { billPeriod, setBillPeriod } = useContext(AppContext);

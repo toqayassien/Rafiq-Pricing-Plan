@@ -1,7 +1,7 @@
 import SingleAddon from "../SingleAddon";
 import { addons } from "../../assets/data";
 import { useContext } from "react";
-import { AppContext } from "../../context";
+import { AppContext } from "../../Context";
 export default function Addons() {
   const {selectedAddons} = useContext(AppContext)
   return (

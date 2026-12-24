@@ -1,5 +1,5 @@
 import { useContext, useRef, useState } from "react";
-import { AppContext } from "../../context";
+import { AppContext } from "../../Context";
 import checkbox from "../../assets/checkbox.svg"
 import checkedbox from "../../assets/checkedbox.svg"
 

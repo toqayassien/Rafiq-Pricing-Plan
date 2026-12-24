@@ -1,5 +1,5 @@
 import { useContext } from "react";
-import { AppContext } from "../../context";
+import { AppContext } from "../../Context";
 import { plans } from "../../assets/data";
 import checkmark from "../../assets/checkmark.svg"
 import whiteCheck from "../../assets/whiteCheck.svg"

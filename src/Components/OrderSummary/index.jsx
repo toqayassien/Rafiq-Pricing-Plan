@@ -1,5 +1,5 @@
 import { useContext, useState } from "react";
-import { AppContext } from "../../context";
+import { AppContext } from "../../Context";
 import { addons } from "../../assets/data";
 import {Link} from 'react-router'
 import arrow from '../../assets/arrow.svg'
